@@ -6,8 +6,6 @@ The portal enables employees to raise support requests, request official email I
 
 🌐 **Live Demo:** https://chatbot-tneb.onrender.com/
 
-💻 **GitHub Repository:** https://github.com/Vikhasini/tneb-helpdesk-portal
-
 ---
 
 # 📌 Features
